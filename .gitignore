@@ -1,0 +1,9 @@
+# Carpetas temporales de Unreal
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+*.sln
